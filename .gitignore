@@ -1,0 +1,36 @@
+# Visual Studio временные файлы
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Результаты сборки
+Debug/
+Release/
+x64/
+x86/
+*.ilk
+*.pdb
+
+# Файлы конфигурации
+appsettings.json
+*.config
+*.dll
+*.exe
+!*.dll
+!*.exe
+
+# VS Code
+.vscode/
+
+# Windows системные файлы
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Проектные файлы
+packages/
+*.nupkg
